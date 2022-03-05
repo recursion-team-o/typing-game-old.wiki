@@ -1,2 +1,2 @@
-[git_github入門スライド.pdf](https://speakerdeck.com/tojimasan/githubru-men-suraido)
+[git_github入門スライド](https://speakerdeck.com/tojimasan/githubru-men-suraido)
 
