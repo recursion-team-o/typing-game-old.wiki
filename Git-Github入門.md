@@ -1,3 +1,2 @@
-GitとGithubについてのスライドを載せる予定です。
+[git_github入門スライド.pdf](https://speakerdeck.com/tojimasan/githubru-men-suraido)
 
-### 工事中
